@@ -7,3 +7,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 8.12.2018    | created the UI with some logic in unity|
 | 11.12.2018   | started the project all over again in Android studio (takes less time) |
 | 16.12.2018   | Finished the market research document  |
+| 27.12.2018   | Met with the researcher and showed to her a demo of the game (she like it) and wrote together some points about adding other things  |
