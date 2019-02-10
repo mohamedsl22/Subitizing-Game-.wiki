@@ -8,3 +8,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 11.12.2018   | started the project all over again in Android studio (takes less time) |
 | 16.12.2018   | Finished the market research document  |
 | 27.12.2018   | Met with the researcher and showed to her a demo of the game (she like it) and wrote together some points about adding other things  |
+| 20.01.2019   | Spoke with the researcher (on the phone) about the updates that I've done.  |
