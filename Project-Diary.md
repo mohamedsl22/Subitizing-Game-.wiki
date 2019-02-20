@@ -15,4 +15,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 08.02.2019   | After many searches on Stack-Overflow and the whole internet and after talking with specialized people I think the best solution is to find a new background without video because no one have an answer.  |
 | 10.02.2019   | I thought about a solution for video background and worked so well as wanted which is to to make the whole game and answers on the same activity.|
 | 11.02.2019   | Working on making the answers appear in the wanted way as the researcher asked for and adding a positive and negative feedback after each answer by the user.  |
-| 14.02.2019   | Found a new way for showing the answers which is by using dialogs. |
+| 14.02.2019   | Found a better way for showing the answers which is by using dialogs and started working on it. |
