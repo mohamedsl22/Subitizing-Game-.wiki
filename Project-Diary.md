@@ -16,4 +16,6 @@ This is the project diary, all important updates, meetings and progress will be 
 | 10.02.2019   | I thought about a solution for video background and worked so well as wanted which is to to make the whole game and answers on the same activity.|
 | 11.02.2019   | Working on making the answers appear in the wanted way as the researcher asked for and adding a positive and negative feedback after each answer by the user.  |
 | 14.02.2019   | Found a better way for showing the answers which is by using dialogs and started working on it. |
-| 19.02.2019   | Started working on alpha document (after I finished 3 final semester tests in a row). |
+| 18.02.2019   | Started working on alpha document (after I finished 3 final semester tests in a row). |
+| 19.02.2019   | The researcher talked to me and asked for a version before the end of the month to see what's new |
+| 26.02.2019   |   |
