@@ -19,3 +19,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 18.02.2019   | Started working on alpha document (after I finished 3 final semester tests in a row). |
 | 19.02.2019   | The researcher talked to me and asked for a version before the end of the month to see what's new |
 | 26.02.2019   | Almost done of a good version to show to the researcher  |
+| 04.03.2019   | Met with researcher, showed her the version and talked about several future things about the app  |
