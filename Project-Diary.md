@@ -11,7 +11,7 @@ This is the project diary, all important updates, meetings and progress will be 
 | 28.12.2018   | Started to rewrite the code to fit the new points that were discussed with the researcher and to be more efficient.|
 | 01.01.2019   | Encountering a problem with putting a video in the background of the canvas   |
 | 05.01.2019   | Managed to solve the problem after by making the height of the video a little bit smaller of the canvas  |
-| 07.11.2019   | Encountered unexpected problem with playing the video of the background in a loop with canvas  on android studio. |
+| 07.01.2019   | Encountered unexpected problem with playing the video of the background in a loop with canvas  on android studio. |
 | 20.01.2019   | Spoke with the researcher (on the phone) about the updates that I've done.  |
 | 29.01.2019   | Met with Assaf Spanier and Rut in Assaf's office in Azrieli college and gave them an update about the progress and everything gone well.   |
 | 08.02.2019   | After many searches on Stack-Overflow and the whole internet and after talking with specialized people I think the best solution is to find a new background without video because no one have an answer.  |
