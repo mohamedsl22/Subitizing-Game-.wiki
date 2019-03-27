@@ -4,7 +4,7 @@ This is the project diary, all important updates, meetings and progress will be 
 | ------------- | ------------- |
 | 29.11.2018 | Met with the researcher who want to create the game and talked about the structure of the game and how it going to work.  |
 | 30.11.2018   | started of making a plan about writing the code and the UI.  |
-| 8.12.2018    | created the UI with some logic in unity.|
+| 08.12.2018    | created the UI with some logic in unity.|
 | 11.12.2018   | started the project all over again in Android studio. |
 | 16.12.2018   | Finished the market research document.  |
 | 27.12.2018   | Met with the researcher and showed to her a demo of the game (she like it) and wrote together some points about adding other things.  |
