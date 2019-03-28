@@ -27,4 +27,5 @@ This is the project diary, all important updates, meetings and progress will be 
 | 23.03.2019   | talked with the researcher and she asked for levels activity.   |
 | 24.03.2019   | done with what the researcher asked for, with other changes.  |
 | 25.03.2019   | uploaded the new update to the google-play store  |
-| 27.03.2019   | need to build the data-base and a server, so started to build a plan for what should it has and how to build  |
+| 26.03.2019   | The researcher talked to me and she said that everything is perfect and even better that she expected   |
+| 27.03.2019   | next step is to build the data-base and a server, so started to build a plan for what should it has and how to build  |
