@@ -29,3 +29,6 @@ This is the project diary, all important updates, meetings and progress will be 
 | 25.03.2019   | uploaded the new update to the google-play store  |
 | 26.03.2019   | The researcher talked to me and she said that everything is perfect and even better that she expected   |
 | 27.03.2019   | next step is to build the data-base and a server, so started to build a plan for what should it has and how to build  |
+| 01.04.2019   | talked to the researcher to set an appointment to talk about the dataBase structure and she said that she will talk to her partner to set a date.  |
+| 21.04.2019   | discussed the database structure with the researcher, and still there some questions that she need to think about the answers|
+| 22.04.2019   |in the meanwhile I started to build the database basics  |
