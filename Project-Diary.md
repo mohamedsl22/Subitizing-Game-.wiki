@@ -36,5 +36,5 @@ This is the project diary, all important updates, meetings and progress will be 
 | 16.05.2019   |Found some bugs , (fixing progress).|
 | 20.05.2019   |started to learn ways to make graphs and charts for the results, and working on functions to give the accurate results without any mistakes. |
 | 25.05.2019   |I showed the researcher the progress and the demo app of the admin app, and she liked it so much.|
-| 28.05.2019   |Still working on the admin app UI and charts, and some few changes.|
-| 31.05.2019   |Start building the search bar (for searching for a specific player).|
+| 28.05.2019   |Start building the search bar (for searching for a specific player).|
+| 01.06.2019   |Still working on the admin app UI and charts, and some few changes.|
