@@ -28,10 +28,13 @@ This is the project diary, all important updates, meetings and progress will be 
 | 24.03.2019   | done with what the researcher asked for, with other changes.  |
 | 25.03.2019   | uploaded the new update to the google-play store  |
 | 26.03.2019   | The researcher talked to me and she said that everything is perfect and even better that she expected   |
-| 27.03.2019   | next step is to build the data-base and a server, so started to build a plan for what should it has and how to build  |
+| 27.03.2019   | next step is to build the data-base and a server, so started to build a plan for what should it has and how to build.|
 | 01.04.2019   | talked to the researcher to set an appointment to talk about the dataBase structure and she said that she will talk to her partner to set a date.  |
-| 21.04.2019   | discussed the database structure with the researcher, and still there some questions that she need to think about the answers|
+| 21.04.2019   | discussed the database structure with the researcher, and still there some questions that she need to think about the answers.|
 | 22.04.2019   |in the meanwhile I started to build the database basics  |
 | 15.05.2019   |There is a ready database on firebase for saving and reading info  |
 | 16.05.2019   |Found some bugs , (fixing progress).|
 | 20.05.2019   |started to learn ways to make graphs and charts for the results, and working on functions to give the accurate results without any mistakes. |
+| 25.05.2019   |I showed the researcher the progress and the demo app of the admin app, and she liked it so much.|
+| 28.05.2019   |Still working on the admin app UI and charts, and some few changes.|
+| 31.05.2019   |Start building the search bar (for searching for a specific player).|
