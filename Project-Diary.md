@@ -31,7 +31,8 @@ This is the project diary, all important updates, meetings and progress will be 
 | 26.03.2019   | The researcher talked to me and she said that everything is perfect and even better that she expected   |
 | 27.03.2019   | next step is to build the data-base and a server, so started to build a plan for what should it has and how to build.|
 | 01.04.2019   | talked to the researcher to set an appointment to talk about the dataBase structure and she said that she will talk to her partner to set a date.  |
-| 21.04.2019   | discussed the database structure with the researcher, and still there some questions that she need to think about the answers.|
+| 20.04.2019   | discussed the database structure with the researcher, and still there some questions that she need to think about the answers.|
+| 21.04.2019   |I thought about creating a second app, only used by the researcher which will make it easier for her from many points, discussed the idea with her and she liked it, and she prefers to call it "Subitizing Admin"  |
 | 22.04.2019   |in the meanwhile I started to build the database basics  |
 | 15.05.2019   |There is a ready database on firebase for saving and reading info  |
 | 16.05.2019   |Found some bugs , (fixing progress).|
