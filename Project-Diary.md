@@ -43,3 +43,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 15.06.2019   |Started to work on the option to add the image of the user to the game as an object.|
 | 16.06.2019   |Now the user can add his own images to the game.|
 | 17.06.2019   |Working on the charts...|
+| 20.06.2019   |All the charts are ready now, working on some UI of the 2 apps, and the final document of the project |
