@@ -40,7 +40,7 @@ This is the project diary, all important updates, meetings and progress will be 
 | 25.05.2019   |I showed the researcher the progress and the demo app of the admin app, and she liked it so much.|
 | 28.05.2019   |Start building the search bar (for searching for a specific player).|
 | 01.06.2019   |Still working on the admin app UI and charts, and some few changes.|
-| 15.06.2019   |Started to work on the option to add the image of the user to the game as an object.|
+| 13.06.2019   |Started to work on the option to add the image of the user to the game as an object.|
 | 16.06.2019   |Now the user can add his own images to the game.|
 | 17.06.2019   |Working on the charts...|
 | 20.06.2019   |All the charts are ready now, working on some UI of the 2 apps, and the final document of the project |
